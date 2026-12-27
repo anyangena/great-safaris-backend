@@ -78,3 +78,4 @@ src/
     catalog.js          GET /api/vehicles, GET /api/tours
     bookings.js          POST /api/bookings, GET /api/bookings (admin)
 ```
+# great-safaris-backend
